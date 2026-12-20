@@ -63,6 +63,21 @@
   @media(max-width:620px){
     .guide-grid{grid-template-columns:1fr}
   }
+
+  .layer-block{margin:34px 0 0}
+  .layer-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin:0 0 4px;padding-bottom:8px;border-bottom:2px solid var(--accent)}
+  .layer-head .layer-num{font-weight:800;color:var(--accent);font-size:.9rem;letter-spacing:.04em;text-transform:uppercase}
+  .layer-head h3{margin:0;color:#0b1f3a;font-size:1.25rem}
+  .layer-head .layer-count{color:#6b7b8f;font-size:.9rem}
+  .layer-block .guide-grid{margin-top:16px}
+  .layer-block .guide-card{--accent:inherit;min-height:210px}
+  .guide-status.done{background:#e8f5ee;color:#1f6b45}
+  .guide-card .guide-link{margin-top:auto;font-weight:800;color:#245f9e;text-decoration:none}
+  .guide-card .guide-link:hover{text-decoration:underline}
+  .course-stats{display:flex;gap:14px;flex-wrap:wrap;margin:18px 0 0}
+  .course-stats div{background:#fff;border:1px solid #dfe8f2;border-radius:14px;padding:12px 16px;min-width:130px}
+  .course-stats strong{display:block;font-size:1.5rem;color:#0b1f3a}
+  .course-stats span{color:#617287;font-size:.9rem}
 </style>
 </head>
 <body>
@@ -94,7 +109,7 @@
   <div class="container">
     <div class="eyebrow">Learn · Mathematics for Data Science</div>
     <h1>Mathematics for Data Science</h1>
-    <p class="lead">A structured path from vectors and matrices to PCA, SVD, multivariable calculus, and optimization.</p>
+    <p class="lead">A 76-guide course in English and Spanish, from the language of mathematics to the mathematics of neural networks.</p>
   </div>
 </section>
 
@@ -106,181 +121,539 @@
 
     <div class="path-intro">
       <div class="path-copy">
-        <h2>Understand the mathematics behind models and algorithms.</h2>
-        <p>Many Data Science tools rely on linear algebra, geometry, and calculus even when those operations are hidden inside a library. This path is designed to make those ideas visible and build them from first principles.</p>
-        <p>We begin with scalars, vectors, and matrices; move into linear systems, subspaces, projections, eigenvalues, PCA, and SVD; and finally connect those ideas with derivatives, gradients, and optimization.</p>
-        <div class="path-note"><strong>Recommended order:</strong> follow the complete sequence. PCA, SVD, Gradient Descent, and Backpropagation become much clearer after mastering vectors, matrices, projections, and derivatives.</div>
+        <h2>Seventy-six guides, from first principles to neural networks.</h2>
+        <p>This course builds the mathematics behind data science from the ground up, in English and Spanish. It starts from the shared language of sets, functions, proofs and Calculus I, and moves through vectors, matrices, linear transformations, eigenvalues and the SVD, probability, PCA, multivariable calculus and optimization, to kernels, graphs, tensors and the mathematics of neural networks.</p>
+        <p>Every guide states what you need before you start, develops each idea with worked examples, proofs at the right depth and figures, connects it to data science, and ends with exercises with complete solutions. The course is self-contained: no statistics or machine-learning course is required.</p>
+        <div class="path-note"><strong>Recommended order:</strong> follow the numbering. Each guide uses only ideas taught in the guides before it, so the sequence is also the safest learning path.</div>
+        <div class="course-stats"><div><strong>76</strong><span>guides in 12 layers</span></div><div><strong>53</strong><span>guides completed</span></div><div><strong>EN · ES</strong><span>every guide in both languages</span></div></div>
       </div>
 
       <img class="path-image" src="../../assets/images/learn-mathematics-data-science.png" alt="Mathematics for Data Science learning path">
     </div>
 
     <div class="eyebrow">Guides</div>
-    <h2 style="margin-top:8px;color:#0b1f3a;">Learning sequence</h2>
-    <p class="section-mini">The path moves from <strong>vectors and matrices</strong> to <strong>linear systems and projections</strong>, then to <strong>eigenvalues, PCA, and SVD</strong>, and ends with <strong>calculus, gradients, and optimization</strong>.</p>
-
-    <div class="path-note" style="margin-top:20px;">
-      <strong>Visual guide:</strong> blue = vectors and basic geometry, green = matrices and linear systems, purple = orthogonality and projections, orange = eigenvalues, PCA and SVD, red = calculus and optimization.
-    </div>
-
-    <div class="guide-grid">
-      <article class="guide-card group-vectors">
-        <span class="guide-status">Planned · 1</span>
-        <h3>Scalars, Vectors and Matrices from First Principles</h3>
-        <p>Learn the basic mathematical language of Data Science: scalars, vectors, matrices, dimensions, shapes, and notation.</p>
-        <div class="disabled-link">Coming soon</div>
-      </article>
-      <article class="guide-card group-vectors">
-        <span class="guide-status">Planned · 2</span>
-        <h3>Vector Operations: Addition, Subtraction and Scalar Multiplication</h3>
-        <p>Learn the fundamental vector operations and interpret addition, subtraction, and scaling algebraically and geometrically.</p>
-        <div class="disabled-link">Coming soon</div>
-      </article>
-      <article class="guide-card group-vectors">
-        <span class="guide-status">Planned · 3</span>
-        <h3>Dot Product from First Principles</h3>
-        <p>Understand the Dot Product as a numerical calculation, a measure of alignment, and a tool for projections and similarity.</p>
-        <div class="disabled-link">Coming soon</div>
-      </article>
-      <article class="guide-card group-vectors">
-        <span class="guide-status">Planned · 4</span>
-        <h3>Norms and Distance Metrics</h3>
-        <p>Study norms, magnitude, and distance metrics, and how they appear in optimization, clustering, and Machine Learning.</p>
-        <div class="disabled-link">Coming soon</div>
-      </article>
-      <article class="guide-card group-matrices">
-        <span class="guide-status">Planned · 5</span>
-        <h3>Matrices and Matrix Operations</h3>
-        <p>Learn addition, transposition, scalar multiplication, and other fundamental matrix operations.</p>
-        <div class="disabled-link">Coming soon</div>
-      </article>
-      <article class="guide-card group-matrices">
-        <span class="guide-status">Planned · 6</span>
-        <h3>Matrix Multiplication: What It Really Means</h3>
-        <p>Understand matrix multiplication from arithmetic, geometric, and transformation-composition perspectives.</p>
-        <div class="disabled-link">Coming soon</div>
-      </article>
-      <article class="guide-card group-matrices">
-        <span class="guide-status">Planned · 7</span>
-        <h3>Systems of Linear Equations</h3>
-        <p>Connect linear equations, matrices, and solutions to understand many fundamental modeling problems.</p>
-        <div class="disabled-link">Coming soon</div>
-      </article>
-      <article class="guide-card group-matrices">
-        <span class="guide-status">Planned · 8</span>
-        <h3>Linear Independence, Span and Basis</h3>
-        <p>Build intuition for linear independence, span, and basis, and why these ideas describe data spaces.</p>
-        <div class="disabled-link">Coming soon</div>
-      </article>
-      <article class="guide-card group-matrices">
-        <span class="guide-status">Planned · 9</span>
-        <h3>Rank and Null Space</h3>
-        <p>Understand what rank measures and what null space represents within a linear transformation.</p>
-        <div class="disabled-link">Coming soon</div>
-      </article>
-      <article class="guide-card group-matrices">
-        <span class="guide-status">Planned · 10</span>
-        <h3>Linear Transformations from First Principles</h3>
-        <p>Interpret a matrix as a transformation that moves, scales, rotates, or projects vectors.</p>
-        <div class="disabled-link">Coming soon</div>
-      </article>
-      <article class="guide-card group-projections">
-        <span class="guide-status">Planned · 11</span>
-        <h3>Determinants: What They Represent and When They Matter</h3>
-        <p>Learn what a determinant measures, how it relates to scale and orientation, and when it is genuinely useful.</p>
-        <div class="disabled-link">Coming soon</div>
-      </article>
-      <article class="guide-card group-projections">
-        <span class="guide-status">Planned · 12</span>
-        <h3>Matrix Inverse and Pseudoinverse</h3>
-        <p>Understand the idea of reversing a transformation and why the pseudoinverse solves problems without an exact inverse.</p>
-        <div class="disabled-link">Coming soon</div>
-      </article>
-      <article class="guide-card group-projections">
-        <span class="guide-status">Planned · 13</span>
-        <h3>Orthogonality and Projections</h3>
-        <p>Study perpendicularity, projections, and vector decomposition—central ideas for regression and dimensionality reduction.</p>
-        <div class="disabled-link">Coming soon</div>
-      </article>
-      <article class="guide-card group-projections">
-        <span class="guide-status">Planned · 14</span>
-        <h3>Least Squares from a Geometric Perspective</h3>
-        <p>Connect Least Squares with projections and understand why the solution approximates data that cannot be fit exactly.</p>
-        <div class="disabled-link">Coming soon</div>
-      </article>
-      <article class="guide-card group-decomposition">
-        <span class="guide-status">Planned · 15</span>
-        <h3>Eigenvalues and Eigenvectors from First Principles</h3>
-        <p>Learn how special directions are preserved by a transformation and what information their eigenvalues contain.</p>
-        <div class="disabled-link">Coming soon</div>
-      </article>
-      <article class="guide-card group-decomposition">
-        <span class="guide-status">Planned · 16</span>
-        <h3>Covariance Matrices and Geometric Structure</h3>
-        <p>Connect covariance, spread, and the geometry of data through the covariance matrix.</p>
-        <div class="disabled-link">Coming soon</div>
-      </article>
-      <article class="guide-card group-decomposition">
-        <span class="guide-status">Planned · 17</span>
-        <h3>PCA from First Principles</h3>
-        <p>Build Principal Component Analysis from variance, eigenvectors, and projections onto new directions.</p>
-        <div class="disabled-link">Coming soon</div>
-      </article>
-      <article class="guide-card group-decomposition">
-        <span class="guide-status">Planned · 18</span>
-        <h3>Singular Value Decomposition (SVD) from First Principles</h3>
-        <p>Understand SVD as a fundamental matrix decomposition and its relationship to structure, energy, and compression.</p>
-        <div class="disabled-link">Coming soon</div>
-      </article>
-      <article class="guide-card group-decomposition">
-        <span class="guide-status">Planned · 19</span>
-        <h3>SVD, PCA and Low-Rank Approximation: How They Connect</h3>
-        <p>Integrate SVD, PCA, and low-rank approximations to understand dimensionality reduction and reconstruction.</p>
-        <div class="disabled-link">Coming soon</div>
-      </article>
-      <article class="guide-card group-calculus">
-        <span class="guide-status">Planned · 20</span>
-        <h3>Functions, Slopes and Derivatives for Data Science</h3>
-        <p>Introduce functions, slopes, and derivatives as the mathematical foundation for understanding change and optimization.</p>
-        <div class="disabled-link">Coming soon</div>
-      </article>
-      <article class="guide-card group-calculus">
-        <span class="guide-status">Planned · 21</span>
-        <h3>Partial Derivatives and Multivariable Functions</h3>
-        <p>Extend derivatives to multivariable functions and learn how to interpret partial changes.</p>
-        <div class="disabled-link">Coming soon</div>
-      </article>
-      <article class="guide-card group-calculus">
-        <span class="guide-status">Planned · 22</span>
-        <h3>The Gradient Vector from First Principles</h3>
-        <p>Understand the gradient as a collection of partial derivatives that points in the direction of greatest increase.</p>
-        <div class="disabled-link">Coming soon</div>
-      </article>
-      <article class="guide-card group-calculus">
-        <span class="guide-status">Planned · 23</span>
-        <h3>The Chain Rule and Backpropagation Foundations</h3>
-        <p>Build the Chain Rule step by step and connect its logic with the mathematical foundations of Backpropagation.</p>
-        <div class="disabled-link">Coming soon</div>
-      </article>
-      <article class="guide-card group-calculus">
-        <span class="guide-status">Planned · 24</span>
-        <h3>Optimization: Minima, Maxima and Gradient Descent</h3>
-        <p>Connect derivatives, gradients, minima, maxima, and Gradient Descent within the optimization process.</p>
-        <div class="disabled-link">Coming soon</div>
-      </article>
-      <article class="guide-card group-calculus">
-        <span class="guide-status">Planned · 25</span>
-        <h3>Convexity and Optimization in Machine Learning</h3>
-        <p>Introduce convexity and explain why the shape of an objective function affects the ease and reliability of optimization.</p>
-        <div class="disabled-link">Coming soon</div>
-      </article>
-    </div>
-
+    <h2 style="margin-top:8px;color:#0b1f3a;">The complete course</h2>
+    <p class="section-mini">The guides are grouped in twelve layers. Completed guides open in this site; the others are marked as planned and will appear here as they are finished.</p>
+    <section class="layer-block" style="--accent:#5b6b80" aria-labelledby="layer-0">
+      <div class="layer-head"><span class="layer-num">Layer 0</span><h3 id="layer-0">Foundations: Language, Proof and Calculus Toolkit</h3><span class="layer-count">5 guides · 01–05</span></div>
+      <div class="guide-grid">
+        <article class="guide-card">
+          <span class="guide-status done">Guide 01</span>
+          <h3>Mathematical Language: Sets, Numbers and Functions</h3>
+          <p>Read and write the basic language every later guide uses, without guessing what a symbol means.</p>
+          <a class="guide-link" href="mathematical-language-sets-numbers-and-functions.html">Read the guide →</a>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status done">Guide 02</span>
+          <h3>Summation, Products and Index Notation</h3>
+          <p>Read Σ formulas confidently and manipulate them correctly, which most data science formulas require.</p>
+          <a class="guide-link" href="summation-products-and-index-notation.html">Read the guide →</a>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status done">Guide 03</span>
+          <h3>Reading and Writing Proofs: Definitions, Theorems and Counterexamples</h3>
+          <p>Understand what makes a mathematical statement true and how to check or refute it.</p>
+          <a class="guide-link" href="reading-and-writing-proofs-definitions-theorems-and-counterexamples.html">Read the guide →</a>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status done">Guide 04</span>
+          <h3>The Calculus I Toolkit: Derivatives, Chain Rule and Single-Variable Optimization</h3>
+          <p>Have the exact Calculus I tools that gradients and optimization will extend, checked and ready.</p>
+          <a class="guide-link" href="the-calculus-i-toolkit-derivatives-chain-rule-and-single-variable-optimization.html">Read the guide →</a>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status done">Guide 05</span>
+          <h3>Coordinates, Angles and Trigonometry for Data Science</h3>
+          <p>Move comfortably in the plane: coordinates, distances, angles, and the sine and cosine that rotations and similarity use.</p>
+          <a class="guide-link" href="coordinates-angles-and-trigonometry-for-data-science.html">Read the guide →</a>
+        </article>
+      </div>
+    </section>
+    <section class="layer-block" style="--accent:#2563a8" aria-labelledby="layer-1">
+      <div class="layer-head"><span class="layer-num">Layer 1</span><h3 id="layer-1">Vectors and Multidimensional Space</h3><span class="layer-count">9 guides · 06–14</span></div>
+      <div class="guide-grid">
+        <article class="guide-card">
+          <span class="guide-status done">Guide 06</span>
+          <h3>Vectors from First Principles: Arrows, Lists and Data Points</h3>
+          <p>Understand a vector as an arrow, as a list of numbers and as a data point, and switch freely between the three.</p>
+          <a class="guide-link" href="vectors-from-first-principles-arrows-lists-and-data-points.html">Read the guide →</a>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status done">Guide 07</span>
+          <h3>Vector Operations and Linear Combinations</h3>
+          <p>Add and scale vectors and build new vectors as linear combinations, the single most-used operation in linear algebra.</p>
+          <a class="guide-link" href="vector-operations-and-linear-combinations.html">Read the guide →</a>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status done">Guide 08</span>
+          <h3>The Dot Product, Angles and Cosine Similarity</h3>
+          <p>Measure how aligned two vectors are, the basis of similarity in recommendations and text search.</p>
+          <a class="guide-link" href="the-dot-product-angles-and-cosine-similarity.html">Read the guide →</a>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status done">Guide 09</span>
+          <h3>Norms, Distances and Unit Vectors</h3>
+          <p>Measure size and distance in several ways and understand why the choice matters.</p>
+          <a class="guide-link" href="norms-distances-and-unit-vectors.html">Read the guide →</a>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status done">Guide 10</span>
+          <h3>Data as Vectors: Observations, Features and Feature Spaces</h3>
+          <p>See a dataset as a cloud of points in a feature space and understand how scaling changes geometry.</p>
+          <a class="guide-link" href="data-as-vectors-observations-features-and-feature-spaces.html">Read the guide →</a>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status done">Guide 11</span>
+          <h3>High-Dimensional Geometry and the Curse of Dimensionality</h3>
+          <p>Develop intuition for what changes when the number of features grows large.</p>
+          <a class="guide-link" href="high-dimensional-geometry-and-the-curse-of-dimensionality.html">Read the guide →</a>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status done">Guide 12</span>
+          <h3>Span and Subspaces</h3>
+          <p>Describe everything reachable from a set of vectors and recognize lines and planes through the origin as subspaces.</p>
+          <a class="guide-link" href="span-and-subspaces.html">Read the guide →</a>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status done">Guide 13</span>
+          <h3>Linear Independence</h3>
+          <p>Detect redundancy among vectors, which later explains rank, multicollinearity and dimension reduction.</p>
+          <a class="guide-link" href="linear-independence.html">Read the guide →</a>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status done">Guide 14</span>
+          <h3>Basis, Dimension and Coordinates</h3>
+          <p>Describe any vector by coordinates in a chosen basis and know what &quot;dimension&quot; really means.</p>
+          <a class="guide-link" href="basis-dimension-and-coordinates.html">Read the guide →</a>
+        </article>
+      </div>
+    </section>
+    <section class="layer-block" style="--accent:#16847a" aria-labelledby="layer-2">
+      <div class="layer-head"><span class="layer-num">Layer 2</span><h3 id="layer-2">Matrices and Linear Systems</h3><span class="layer-count">8 guides · 15–22</span></div>
+      <div class="guide-grid">
+        <article class="guide-card">
+          <span class="guide-status done">Guide 15</span>
+          <h3>Matrices from First Principles: Shapes, Entries, Transpose and Addition</h3>
+          <p>Read and build matrices, starting with the data matrix that holds a whole dataset.</p>
+          <a class="guide-link" href="matrices-from-first-principles-shapes-entries-transpose-and-addition.html">Read the guide →</a>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status done">Guide 16</span>
+          <h3>Matrix–Vector Multiplication: Row and Column Views</h3>
+          <p>Compute Ax in two ways and see it as both many dot products and one linear combination.</p>
+          <a class="guide-link" href="matrix-vector-multiplication-row-and-column-views.html">Read the guide →</a>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status done">Guide 17</span>
+          <h3>Matrix Multiplication and Composition</h3>
+          <p>Multiply matrices correctly and understand why the definition is what it is.</p>
+          <a class="guide-link" href="matrix-multiplication-and-composition.html">Read the guide →</a>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status done">Guide 18</span>
+          <h3>Special Matrices: Identity, Diagonal, Triangular and Symmetric</h3>
+          <p>Recognize the matrices with special structure that appear everywhere and exploit their shortcuts.</p>
+          <a class="guide-link" href="special-matrices-identity-diagonal-triangular-and-symmetric.html">Read the guide →</a>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status done">Guide 19</span>
+          <h3>Systems of Linear Equations and Gaussian Elimination</h3>
+          <p>Solve any small linear system systematically and know when it has one, none or infinitely many solutions.</p>
+          <a class="guide-link" href="systems-of-linear-equations-and-gaussian-elimination.html">Read the guide →</a>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status done">Guide 20</span>
+          <h3>Column Space, Null Space, Rank and Rank–Nullity</h3>
+          <p>Know which outputs a matrix can produce, which inputs it destroys, and how many independent directions it really has.</p>
+          <a class="guide-link" href="column-space-null-space-rank-and-rank-nullity.html">Read the guide →</a>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status done">Guide 21</span>
+          <h3>The Matrix Inverse</h3>
+          <p>Know when a matrix can be undone, how to compute its inverse, and why you rarely should in practice.</p>
+          <a class="guide-link" href="the-matrix-inverse.html">Read the guide →</a>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status done">Guide 22</span>
+          <h3>The Determinant: Area, Volume and Invertibility</h3>
+          <p>Read the determinant as the scaling of area or volume and use it to decide invertibility.</p>
+          <a class="guide-link" href="the-determinant-area-volume-and-invertibility.html">Read the guide →</a>
+        </article>
+      </div>
+    </section>
+    <section class="layer-block" style="--accent:#7253a5" aria-labelledby="layer-3">
+      <div class="layer-head"><span class="layer-num">Layer 3</span><h3 id="layer-3">Linear Transformations and Geometry</h3><span class="layer-count">8 guides · 23–30</span></div>
+      <div class="guide-grid">
+        <article class="guide-card">
+          <span class="guide-status done">Guide 23</span>
+          <h3>Linear Transformations and Their Matrices</h3>
+          <p>See every matrix as a function that moves space, and every linear function as a matrix.</p>
+          <a class="guide-link" href="linear-transformations-and-their-matrices.html">Read the guide →</a>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status done">Guide 24</span>
+          <h3>Geometric Transformations of the Plane: Scaling, Rotation, Reflection, Shear and Projection</h3>
+          <p>Recognize and build the basic transformations of the plane and read their determinants.</p>
+          <a class="guide-link" href="geometric-transformations-of-the-plane-scaling-rotation-reflection-shear-and-projection.html">Read the guide →</a>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status done">Guide 25</span>
+          <h3>Change of Basis: Same Vector, New Coordinates</h3>
+          <p>Translate between coordinate systems and see the same transformation expressed in different bases.</p>
+          <a class="guide-link" href="change-of-basis-same-vector-new-coordinates.html">Read the guide →</a>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status done">Guide 26</span>
+          <h3>Orthogonality, Orthonormal Bases and Orthogonal Matrices</h3>
+          <p>Use perpendicular directions, the most convenient coordinate systems there are.</p>
+          <a class="guide-link" href="orthogonality-orthonormal-bases-and-orthogonal-matrices.html">Read the guide →</a>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status done">Guide 27</span>
+          <h3>Orthogonal Projections</h3>
+          <p>Find the closest point in a line or subspace, the geometric heart of fitting.</p>
+          <a class="guide-link" href="orthogonal-projections.html">Read the guide →</a>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status done">Guide 28</span>
+          <h3>Gram–Schmidt and the QR Decomposition</h3>
+          <p>Turn any basis into an orthonormal one and factor a matrix as QR.</p>
+          <a class="guide-link" href="gram-schmidt-and-the-qr-decomposition.html">Read the guide →</a>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status done">Guide 29</span>
+          <h3>Least Squares as Projection</h3>
+          <p>Fit a line to data by projecting, and see the normal equations appear from geometry, without calculus.</p>
+          <a class="guide-link" href="least-squares-as-projection.html">Read the guide →</a>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status done">Guide 30</span>
+          <h3>Computing with Matrices: Floating Point, Conditioning and Stability</h3>
+          <p>Understand why correct formulas can give wrong numbers, and how to compute safely.</p>
+          <a class="guide-link" href="computing-with-matrices-floating-point-conditioning-and-stability.html">Read the guide →</a>
+        </article>
+      </div>
+    </section>
+    <section class="layer-block" style="--accent:#c77a22" aria-labelledby="layer-4">
+      <div class="layer-head"><span class="layer-num">Layer 4</span><h3 id="layer-4">Eigenvalues, Decompositions and the SVD</h3><span class="layer-count">8 guides · 31–38</span></div>
+      <div class="guide-grid">
+        <article class="guide-card">
+          <span class="guide-status done">Guide 31</span>
+          <h3>Eigenvalues and Eigenvectors: Directions That Do Not Turn</h3>
+          <p>Find the special directions a transformation only stretches, and read what the stretch factors mean.</p>
+          <a class="guide-link" href="eigenvalues-and-eigenvectors-directions-that-do-not-turn.html">Read the guide →</a>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status done">Guide 32</span>
+          <h3>The Characteristic Polynomial and Complex Eigenvalues</h3>
+          <p>Compute all eigenvalues of small matrices and understand what complex eigenvalues mean geometrically.</p>
+          <a class="guide-link" href="the-characteristic-polynomial-and-complex-eigenvalues.html">Read the guide →</a>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status done">Guide 33</span>
+          <h3>Diagonalization and Matrix Powers</h3>
+          <p>Rewrite a matrix in its eigenvector basis and compute high powers effortlessly.</p>
+          <a class="guide-link" href="diagonalization-and-matrix-powers.html">Read the guide →</a>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status done">Guide 34</span>
+          <h3>Symmetric Matrices and the Spectral Theorem</h3>
+          <p>Learn why symmetric matrices, like covariance matrices, always have real eigenvalues and perpendicular eigenvectors.</p>
+          <a class="guide-link" href="symmetric-matrices-and-the-spectral-theorem.html">Read the guide →</a>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status done">Guide 35</span>
+          <h3>Quadratic Forms and Positive Definiteness</h3>
+          <p>Read xᵀAx as a bowl, a saddle or a ridge, which later decides minima and stability.</p>
+          <a class="guide-link" href="quadratic-forms-and-positive-definiteness.html">Read the guide →</a>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status done">Guide 36</span>
+          <h3>The Singular Value Decomposition</h3>
+          <p>Factor any matrix, square or not, as rotate–stretch–rotate.</p>
+          <a class="guide-link" href="the-singular-value-decomposition.html">Read the guide →</a>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status done">Guide 37</span>
+          <h3>The Pseudoinverse and Rank-Deficient Least Squares</h3>
+          <p>Solve least-squares problems even when columns are dependent, and know which of the infinitely many solutions software returns.</p>
+          <a class="guide-link" href="the-pseudoinverse-and-rank-deficient-least-squares.html">Read the guide →</a>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status done">Guide 38</span>
+          <h3>Low-Rank Approximation and the Eckart–Young Theorem</h3>
+          <p>Compress a matrix by keeping its largest singular values and measure what you lose.</p>
+          <a class="guide-link" href="low-rank-approximation-and-the-eckart-young-theorem.html">Read the guide →</a>
+        </article>
+      </div>
+    </section>
+    <section class="layer-block" style="--accent:#a8457a" aria-labelledby="layer-5">
+      <div class="layer-head"><span class="layer-num">Layer 5</span><h3 id="layer-5">Probability Toolkit for Data Science</h3><span class="layer-count">4 guides · 39–42</span></div>
+      <div class="guide-grid">
+        <article class="guide-card">
+          <span class="guide-status done">Guide 39</span>
+          <h3>Random Variables, Expectation, Variance and Independence</h3>
+          <p>Own the probability language that the rest of the course needs, written so that later matrix formulas read naturally.</p>
+          <a class="guide-link" href="random-variables-expectation-variance-and-independence.html">Read the guide →</a>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status done">Guide 40</span>
+          <h3>Random Vectors, Mean Vectors and Covariance Matrices</h3>
+          <p>Move from one random number to a random point in ℝⁿ, and read its covariance matrix as the shape of a data cloud, both for a population and for a sample.</p>
+          <a class="guide-link" href="random-vectors-mean-vectors-and-covariance-matrices.html">Read the guide →</a>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status done">Guide 41</span>
+          <h3>The Multivariate Normal Distribution, Mahalanobis Distance and Whitening</h3>
+          <p>Read the most used model of a data cloud as a stretched and rotated bell, measure distance in units of the cloud, and undo the stretch.</p>
+          <a class="guide-link" href="the-multivariate-normal-distribution-mahalanobis-distance-and-whitening.html">Read the guide →</a>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status done">Guide 42</span>
+          <h3>Information Theory for Data Science: Entropy, Cross-Entropy and KL Divergence</h3>
+          <p>Understand why classification losses contain logarithms, by measuring uncertainty and the cost of using the wrong distribution.</p>
+          <a class="guide-link" href="information-theory-for-data-science-entropy-cross-entropy-and-kl-divergence.html">Read the guide →</a>
+        </article>
+      </div>
+    </section>
+    <section class="layer-block" style="--accent:#b3612b" aria-labelledby="layer-6">
+      <div class="layer-head"><span class="layer-num">Layer 6</span><h3 id="layer-6">Principal Component Analysis</h3><span class="layer-count">3 guides · 43–45</span></div>
+      <div class="guide-grid">
+        <article class="guide-card">
+          <span class="guide-status done">Guide 43</span>
+          <h3>Principal Component Analysis I: Directions of Maximum Variance</h3>
+          <p>Derive PCA from scratch: the best direction to look at a data cloud is an eigenvector of its covariance matrix.</p>
+          <a class="guide-link" href="principal-component-analysis-i-directions-of-maximum-variance.html">Read the guide →</a>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status done">Guide 44</span>
+          <h3>Principal Component Analysis II: Computing, Interpreting and Choosing Components</h3>
+          <p>Compute PCA by eigen-decomposition and by SVD and decide how many components to keep.</p>
+          <a class="guide-link" href="principal-component-analysis-ii-computing-interpreting-and-choosing-components.html">Read the guide →</a>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status done">Guide 45</span>
+          <h3>Principal Component Analysis III: Integrated Case Study and Limits</h3>
+          <p>Carry out a complete PCA by hand and in code, and know when PCA misleads.</p>
+          <a class="guide-link" href="principal-component-analysis-iii-integrated-case-study-and-limits.html">Read the guide →</a>
+        </article>
+      </div>
+    </section>
+    <section class="layer-block" style="--accent:#b94d5c" aria-labelledby="layer-7">
+      <div class="layer-head"><span class="layer-num">Layer 7</span><h3 id="layer-7">Multivariable Calculus</h3><span class="layer-count">7 guides · 46–52</span></div>
+      <div class="guide-grid">
+        <article class="guide-card">
+          <span class="guide-status done">Guide 46</span>
+          <h3>Functions of Several Variables: Surfaces, Level Sets and Contours</h3>
+          <p>Picture a function of many inputs as a landscape and read its contour map.</p>
+          <a class="guide-link" href="functions-of-several-variables-surfaces-level-sets-and-contours.html">Read the guide →</a>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status done">Guide 47</span>
+          <h3>Partial Derivatives</h3>
+          <p>Differentiate with respect to one input at a time and read each partial as a slope in one direction.</p>
+          <a class="guide-link" href="partial-derivatives.html">Read the guide →</a>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status done">Guide 48</span>
+          <h3>The Gradient and Directional Derivatives</h3>
+          <p>Find the direction of steepest increase and see why gradient descent moves against it.</p>
+          <a class="guide-link" href="the-gradient-and-directional-derivatives.html">Read the guide →</a>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status done">Guide 49</span>
+          <h3>Vector-Valued Functions and the Jacobian Matrix</h3>
+          <p>Differentiate functions that output vectors and organize the result as a matrix.</p>
+          <a class="guide-link" href="vector-valued-functions-and-the-jacobian-matrix.html">Read the guide →</a>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status done">Guide 50</span>
+          <h3>The Multivariable Chain Rule</h3>
+          <p>Differentiate compositions of many-variable functions, the exact rule behind backpropagation.</p>
+          <a class="guide-link" href="the-multivariable-chain-rule.html">Read the guide →</a>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status done">Guide 51</span>
+          <h3>The Hessian and Second-Order Taylor Approximation</h3>
+          <p>Describe curvature with the Hessian and approximate any smooth function by a quadratic.</p>
+          <a class="guide-link" href="the-hessian-and-second-order-taylor-approximation.html">Read the guide →</a>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status done">Guide 52</span>
+          <h3>Matrix Calculus: Gradients of Linear and Quadratic Forms</h3>
+          <p>Differentiate expressions like wᵀx, xᵀAx and ‖y − Xw‖² directly, and rederive least squares with calculus.</p>
+          <a class="guide-link" href="matrix-calculus-gradients-of-linear-and-quadratic-forms.html">Read the guide →</a>
+        </article>
+      </div>
+    </section>
+    <section class="layer-block" style="--accent:#8f2d3c" aria-labelledby="layer-8">
+      <div class="layer-head"><span class="layer-num">Layer 8</span><h3 id="layer-8">Optimization</h3><span class="layer-count">9 guides · 53–61</span></div>
+      <div class="guide-grid">
+        <article class="guide-card">
+          <span class="guide-status done">Guide 53</span>
+          <h3>Unconstrained Optimization: Critical Points, Saddles and the Second-Derivative Test</h3>
+          <p>Find and classify the minima, maxima and saddles of functions of several variables.</p>
+          <a class="guide-link" href="unconstrained-optimization-critical-points-saddles-and-the-second-derivative-test.html">Read the guide →</a>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status">Planned · 54</span>
+          <h3>Convex Sets and Convex Functions</h3>
+          <p>Recognize the problems where every local minimum is global.</p>
+          <div class="disabled-link">Coming soon</div>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status">Planned · 55</span>
+          <h3>Gradient Descent from First Principles</h3>
+          <p>Run gradient descent by hand and understand each part of the update rule.</p>
+          <div class="disabled-link">Coming soon</div>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status">Planned · 56</span>
+          <h3>Learning Rates, Convergence and Conditioning</h3>
+          <p>Predict when gradient descent converges, diverges or zigzags, using eigenvalues.</p>
+          <div class="disabled-link">Coming soon</div>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status">Planned · 57</span>
+          <h3>Stochastic and Mini-Batch Gradient Descent, Momentum and Adam</h3>
+          <p>Understand the mathematics of the optimizers used to train modern models.</p>
+          <div class="disabled-link">Coming soon</div>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status">Planned · 58</span>
+          <h3>Newton&#x27;s Method and Second-Order Optimization</h3>
+          <p>Use curvature to take smarter steps, and see why Newton&#x27;s method is fast near a minimum but expensive and fragile far from it.</p>
+          <div class="disabled-link">Coming soon</div>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status">Planned · 59</span>
+          <h3>Constrained Optimization and Lagrange Multipliers</h3>
+          <p>Optimize under constraints and see PCA rederived as a constrained problem.</p>
+          <div class="disabled-link">Coming soon</div>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status">Planned · 60</span>
+          <h3>Inequality Constraints, KKT Conditions and Duality</h3>
+          <p>Handle constraints of the form g(x) ≤ 0, read which constraints are active, and see how a problem can be studied through its dual.</p>
+          <div class="disabled-link">Coming soon</div>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status">Planned · 61</span>
+          <h3>Regularization Geometry: Ridge, Lasso and Subgradients</h3>
+          <p>See regularization as geometry and linear algebra: ridge fixes ill-conditioned systems, and lasso&#x27;s corners make coefficients exactly zero.</p>
+          <div class="disabled-link">Coming soon</div>
+        </article>
+      </div>
+    </section>
+    <section class="layer-block" style="--accent:#2f7d4f" aria-labelledby="layer-9">
+      <div class="layer-head"><span class="layer-num">Layer 9</span><h3 id="layer-9">Mathematics of Machine Learning: Kernels and Graphs</h3><span class="layer-count">3 guides · 62–64</span></div>
+      <div class="guide-grid">
+        <article class="guide-card">
+          <span class="guide-status">Planned · 62</span>
+          <h3>Kernels, Feature Maps and Gram Matrices</h3>
+          <p>See how many models work with inner products only, and how a kernel computes inner products in a feature space you never build.</p>
+          <div class="disabled-link">Coming soon</div>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status">Planned · 63</span>
+          <h3>Graphs as Matrices: Markov Chains, Power Iteration and PageRank</h3>
+          <p>Write a network as a matrix and use eigenvectors to find where a random walk spends its time.</p>
+          <div class="disabled-link">Coming soon</div>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status">Planned · 64</span>
+          <h3>The Graph Laplacian and Spectral Clustering</h3>
+          <p>Cut a graph into natural groups using an eigenvector, and see why the quadratic form of the Laplacian measures how well a labeling respects the graph.</p>
+          <div class="disabled-link">Coming soon</div>
+        </article>
+      </div>
+    </section>
+    <section class="layer-block" style="--accent:#3d5a99" aria-labelledby="layer-10">
+      <div class="layer-head"><span class="layer-num">Layer 10</span><h3 id="layer-10">Tensors</h3><span class="layer-count">3 guides · 65–67</span></div>
+      <div class="guide-grid">
+        <article class="guide-card">
+          <span class="guide-status">Planned · 65</span>
+          <h3>Tensors I: Shapes, Axes, Indexing and Reshaping</h3>
+          <p>Read and manipulate the multi-axis arrays that hold images, batches and sequences, without losing track of which number means what.</p>
+          <div class="disabled-link">Coming soon</div>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status">Planned · 66</span>
+          <h3>Tensors II: Broadcasting, Elementwise Operations and Reductions</h3>
+          <p>Predict exactly what happens when tensors of different shapes are added, multiplied elementwise or summed along an axis.</p>
+          <div class="disabled-link">Coming soon</div>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status">Planned · 67</span>
+          <h3>Tensors III: Contraction, Einsum and Batched Matrix Multiplication</h3>
+          <p>See matrix multiplication as one case of contracting a shared index, and write any such operation in one line of index notation.</p>
+          <div class="disabled-link">Coming soon</div>
+        </article>
+      </div>
+    </section>
+    <section class="layer-block" style="--accent:#4b3f8f" aria-labelledby="layer-11">
+      <div class="layer-head"><span class="layer-num">Layer 11</span><h3 id="layer-11">The Mathematics of Neural Networks</h3><span class="layer-count">9 guides · 68–76</span></div>
+      <div class="guide-grid">
+        <article class="guide-card">
+          <span class="guide-status">Planned · 68</span>
+          <h3>The Neuron as a Function: Weighted Sums, Activations and Decision Boundaries</h3>
+          <p>Write a single artificial neuron as mathematics and see its decision boundary as a hyperplane.</p>
+          <div class="disabled-link">Coming soon</div>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status">Planned · 69</span>
+          <h3>Layers as Matrix Functions: The Forward Pass with Shapes</h3>
+          <p>Compute a network&#x27;s output as a composition of matrix functions, tracking every shape.</p>
+          <div class="disabled-link">Coming soon</div>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status">Planned · 70</span>
+          <h3>Loss Functions: Squared Error, Softmax and Cross-Entropy</h3>
+          <p>Derive the losses networks minimize and their gradients with respect to outputs.</p>
+          <div class="disabled-link">Coming soon</div>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status">Planned · 71</span>
+          <h3>Computational Graphs and Backpropagation</h3>
+          <p>Compute every gradient of a network by passing messages backward through a graph.</p>
+          <div class="disabled-link">Coming soon</div>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status">Planned · 72</span>
+          <h3>Backpropagation in Matrix Form</h3>
+          <p>Write backpropagation for whole layers with matrices, as frameworks implement it.</p>
+          <div class="disabled-link">Coming soon</div>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status">Planned · 73</span>
+          <h3>Convolution I: Convolution as a Linear Map, Padding, Stride and Channels</h3>
+          <p>Compute convolutions by hand, predict output shapes, and see that a convolutional layer is a linear map with a special sparse, repeated structure.</p>
+          <div class="disabled-link">Coming soon</div>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status">Planned · 74</span>
+          <h3>Convolution II: Gradients, Parameter Sharing and Pooling</h3>
+          <p>Backpropagate through a convolutional layer and see that weight sharing turns gradients into sums over positions.</p>
+          <div class="disabled-link">Coming soon</div>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status">Planned · 75</span>
+          <h3>The Mathematics of Attention: Scaled Dot-Product, Softmax and Multi-Head Attention</h3>
+          <p>Compute an attention layer by hand, explain every factor in softmax(QKᵀ/√dₖ)V, and track its shapes.</p>
+          <div class="disabled-link">Coming soon</div>
+        </article>
+        <article class="guide-card">
+          <span class="guide-status">Planned · 76</span>
+          <h3>The Mathematics of One Training Step: An Integrated Case</h3>
+          <p>Carry a tiny network through a complete training step by hand and see every brick of the course at work.</p>
+          <div class="disabled-link">Coming soon</div>
+        </article>
+      </div>
+    </section>
     <div class="sequence">
       <h3>Why this order?</h3>
-      <p>We first build the language of vectors and matrices because much of Data Science represents data using matrix structures. We then study linear systems, span, basis, rank, and linear transformations to understand how information is organized and transformed.</p>
-      <p>Orthogonality, projections, and Least Squares prepare the ground for Eigenvalues, Eigenvectors, PCA, and SVD—essential tools for dimensionality reduction, compression, and structural analysis.</p>
-      <p>Finally, functions, derivatives, gradients, the Chain Rule, and convexity connect this foundation with optimization, Gradient Descent, and the mathematical mechanisms used to train Machine Learning and Deep Learning models.</p>
+      <p>Each layer adds one kind of idea. Vectors and matrices give data a geometry; linear transformations, projections and decompositions reveal its structure; probability and PCA describe data clouds; multivariable calculus and optimization explain how models learn.</p>
+      <p>The last layers put everything together: kernels and graphs, tensors, and the mathematics of neural networks, ending with one complete training step worked by hand.</p>
     </div>
   </div>
 </section>
