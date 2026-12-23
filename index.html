@@ -14,6 +14,11 @@
 
   <link rel="icon" href="assets/images/favicon.svg">
   <link rel="stylesheet" href="assets/css/style.css">
+<style>
+  .card-placeholder{aspect-ratio:16/10;display:flex;align-items:center;justify-content:center;padding:22px;text-align:center;background:linear-gradient(135deg,#eef3fa,#e3ebf6);color:#7a8ba1;font-family:'Source Serif 4',Georgia,serif;font-size:1.25rem;font-weight:700;border-bottom:1px solid #dfe8f2}
+  .soon-badge{display:inline-flex;align-self:flex-start;margin:0 0 10px;padding:4px 10px;border-radius:999px;background:#2563eb;color:#fff;font-size:.72rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase}
+  @media(min-width:901px){.cards-3.areas-grid>:last-child:nth-child(3n+1),.learning-grid>:last-child:nth-child(3n+1),.resource-grid>:last-child:nth-child(3n+1){grid-column:2}}
+</style>
 </head>
 
 <body>
@@ -252,28 +257,27 @@
       </div>
 
 
-      <div class="cards-3">
+      <div class="cards-3 areas-grid">
 
-
-        <!-- DATA SCIENCE FOUNDATIONS -->
+        <!-- MATHEMATICS FOR DATA SCIENCE -->
         <article class="topic-card">
 
           <img
-            src="assets/images/home-data-science-foundations.png"
-            alt="Data Science Foundations"
+            src="assets/images/home-mathematics-data-science.png"
+            alt="Mathematics for Data Science"
           >
 
           <div class="card-body">
 
             <p>
-              Metrics, validation, thresholds, model evaluation
-              and the foundations needed to understand how
-              Data Science solutions are built and evaluated.
+              Vectors, matrices, geometry, eigenvalues, PCA, SVD,
+              calculus and optimization explained from first principles
+              and connected to Data Science applications.
             </p>
 
             <a
-              href="learn/data-science-foundations/"
-              aria-label="Explore Data Science Foundations"
+              href="learn/mathematics-data-science/"
+              aria-label="Explore Mathematics for Data Science"
             >
               <strong>
                 Explore area →
@@ -315,6 +319,31 @@
         </article>
 
 
+        <!-- COMPUTING AND PROGRAMMING FOR DATA SCIENCE -->
+        <article class="topic-card">
+
+          <div class="card-placeholder" role="img" aria-label="Computing and Programming for Data Science">Computing and Programming for Data Science</div>
+
+          <div class="card-body">
+
+            <p>
+              Python, algorithms, data structures, NumPy, pandas, SQL, visualization, Jupyter, Git and reproducible analysis.
+            </p>
+
+            <a
+              href="learn/computing-programming-data-science/"
+              aria-label="Explore Computing and Programming for Data Science"
+            >
+              <strong>
+                Explore area →
+              </strong>
+            </a>
+
+          </div>
+
+        </article>
+
+
         <!-- MACHINE LEARNING -->
         <article class="topic-card">
 
@@ -334,36 +363,6 @@
             <a
               href="learn/machine-learning/"
               aria-label="Explore Machine Learning"
-            >
-              <strong>
-                Explore area →
-              </strong>
-            </a>
-
-          </div>
-
-        </article>
-
-
-        <!-- MATHEMATICS FOR DATA SCIENCE -->
-        <article class="topic-card">
-
-          <img
-            src="assets/images/home-mathematics-data-science.png"
-            alt="Mathematics for Data Science"
-          >
-
-          <div class="card-body">
-
-            <p>
-              Vectors, matrices, geometry, eigenvalues, PCA, SVD,
-              calculus and optimization explained from first principles
-              and connected to Data Science applications.
-            </p>
-
-            <a
-              href="learn/mathematics-data-science/"
-              aria-label="Explore Mathematics for Data Science"
             >
               <strong>
                 Explore area →
@@ -405,25 +404,124 @@
         </article>
 
 
-        <!-- SQL PYTHON & TOOLS -->
+        <!-- ARTIFICIAL INTELLIGENCE -->
         <article class="topic-card">
 
-          <img
-            src="assets/images/home-sql-python-tools.png"
-            alt="SQL Python and Tools"
-          >
+          <div class="card-placeholder" role="img" aria-label="Artificial Intelligence">Artificial Intelligence</div>
+
+          <div class="card-body">
+
+            <span class="soon-badge">Coming soon</span>
+            <p>
+              Search, reasoning, knowledge representation, planning, intelligent agents and modern AI systems.
+            </p>
+
+            <a
+              href="learn/artificial-intelligence/"
+              aria-label="Explore Artificial Intelligence"
+            >
+              <strong>
+                Explore area →
+              </strong>
+            </a>
+
+          </div>
+
+        </article>
+
+
+        <!-- DATA ENGINEERING -->
+        <article class="topic-card">
+
+          <div class="card-placeholder" role="img" aria-label="Data Engineering">Data Engineering</div>
+
+          <div class="card-body">
+
+            <span class="soon-badge">Coming soon</span>
+            <p>
+              Data pipelines, data modeling, warehouses, streaming, orchestration and reliable data systems.
+            </p>
+
+            <a
+              href="learn/data-engineering/"
+              aria-label="Explore Data Engineering"
+            >
+              <strong>
+                Explore area →
+              </strong>
+            </a>
+
+          </div>
+
+        </article>
+
+
+        <!-- MLOPS AND AI ENGINEERING -->
+        <article class="topic-card">
+
+          <div class="card-placeholder" role="img" aria-label="MLOps and AI Engineering">MLOps and AI Engineering</div>
+
+          <div class="card-body">
+
+            <span class="soon-badge">Coming soon</span>
+            <p>
+              Deploying, monitoring and scaling machine learning systems, from a trained model to a reliable service.
+            </p>
+
+            <a
+              href="learn/mlops-ai-engineering/"
+              aria-label="Explore MLOps and AI Engineering"
+            >
+              <strong>
+                Explore area →
+              </strong>
+            </a>
+
+          </div>
+
+        </article>
+
+
+        <!-- ECONOMETRICS AND CAUSAL INFERENCE -->
+        <article class="topic-card">
+
+          <div class="card-placeholder" role="img" aria-label="Econometrics and Causal Inference">Econometrics and Causal Inference</div>
+
+          <div class="card-body">
+
+            <span class="soon-badge">Coming soon</span>
+            <p>
+              Regression, identification, experiments, instrumental variables, panel data and causal effects.
+            </p>
+
+            <a
+              href="learn/econometrics-causal-inference/"
+              aria-label="Explore Econometrics and Causal Inference"
+            >
+              <strong>
+                Explore area →
+              </strong>
+            </a>
+
+          </div>
+
+        </article>
+
+
+        <!-- APPLIED DATA SCIENCE AND DECISION MAKING -->
+        <article class="topic-card">
+
+          <div class="card-placeholder" role="img" aria-label="Applied Data Science and Decision Making">Applied Data Science and Decision Making</div>
 
           <div class="card-body">
 
             <p>
-              Python, NumPy, pandas, SQL, data cleaning,
-              joins, aggregations, visualization, Jupyter,
-              Git and reproducible analysis.
+              Model evaluation, thresholds, validation, experimentation and turning data into business decisions.
             </p>
 
             <a
-              href="learn/sql-python-tools/"
-              aria-label="Explore SQL Python and Tools"
+              href="learn/applied-data-science-decision-making/"
+              aria-label="Explore Applied Data Science and Decision Making"
             >
               <strong>
                 Explore area →
@@ -768,7 +866,7 @@
           <div class="card-body">
 
             <span class="tag">
-              Data Science Foundations
+              Applied Data Science
             </span>
 
             <h3>
@@ -782,7 +880,7 @@
             </p>
 
             <a
-              href="learn/data-science-foundations/confusion-matrix.html"
+              href="learn/applied-data-science-decision-making/confusion-matrix.html"
             >
               <strong>
                 Read guide →

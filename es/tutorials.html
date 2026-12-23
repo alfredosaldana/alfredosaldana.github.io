@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Recursos de aprendizaje de Alfredo Saldana: Data Science Foundations, Statistics & Probability, Machine Learning, Mathematics for Data Science, Deep Learning y SQL, Python & Tools.">
+<meta name="description" content="Recursos de aprendizaje de Alfredo Saldana en diez áreas: Matemáticas, Estadística y Probabilidad, Computación y Programación, Machine Learning, Deep Learning, Inteligencia Artificial, Ingeniería de Datos, MLOps, Econometría e Inferencia Causal, y Ciencia de Datos Aplicada.">
 <title>Recursos — Alfredo Saldana</title>
 
 <link rel="icon" href="../assets/images/favicon.svg">
@@ -16,7 +16,7 @@
 .resource-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
 .resource-card{background:#fff;border:1px solid #dfe8f2;border-radius:20px;overflow:hidden;box-shadow:0 10px 28px rgba(18,42,74,.07);display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
 .resource-card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(18,42,74,.12);border-color:#cbdced}
-.resource-card img{display:block;width:100%;height:auto;object-fit:contain;background:#f5f8fc}
+.resource-card img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;background:#f5f8fc}
 .resource-body{padding:20px;display:flex;flex-direction:column;flex:1}
 .resource-body p{color:#607085;line-height:1.65;margin:0 0 18px}
 .resource-body a{margin-top:auto;text-decoration:none;color:#0b1f3a;font-weight:800}
@@ -28,6 +28,11 @@
   .ai-disclosure{margin-top:26px;padding-top:18px;border-top:1px solid #e1e8f0;color:#64748b;font-size:.85rem;line-height:1.7;}
   .ai-disclosure h3{margin:0 0 8px;color:#475569;font-size:.9rem;font-weight:700;}
   .ai-disclosure p{margin:0;}
+</style>
+<style>
+  .card-placeholder{aspect-ratio:16/10;display:flex;align-items:center;justify-content:center;padding:22px;text-align:center;background:linear-gradient(135deg,#eef3fa,#e3ebf6);color:#7a8ba1;font-family:'Source Serif 4',Georgia,serif;font-size:1.25rem;font-weight:700;border-bottom:1px solid #dfe8f2}
+  .soon-badge{display:inline-flex;align-self:flex-start;margin:0 0 10px;padding:4px 10px;border-radius:999px;background:#2563eb;color:#fff;font-size:.72rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase}
+  @media(min-width:901px){.cards-3.areas-grid>:last-child:nth-child(3n+1),.learning-grid>:last-child:nth-child(3n+1),.resource-grid>:last-child:nth-child(3n+1){grid-column:2}}
 </style>
 </head>
 
@@ -93,16 +98,17 @@
     <div class="resource-grid">
 
       <article class="resource-card">
-        <img src="../assets/images/learn-data-science-foundations.png"
-             alt="Data Science Foundations">
+        <img src="../assets/images/learn-mathematics-data-science.png"
+             alt="Mathematics for Data Science">
         <div class="resource-body">
           <p>
-            Métricas, validación, thresholds, model evaluation y los fundamentos
-            necesarios para comprender cómo se construyen y evalúan soluciones de Data Science.
+            Vectors, matrices, geometry, eigenvalues, PCA, SVD,
+            calculus y optimization explicados desde los fundamentos.
           </p>
-          <a href="learn/data-science-foundations/">Explorar ruta →</a>
+          <a href="learn/mathematics-data-science/">Explorar ruta →</a>
         </div>
       </article>
+
 
       <article class="resource-card">
         <img src="../assets/images/learn-statistics-probability.png"
@@ -116,6 +122,19 @@
         </div>
       </article>
 
+
+      <article class="resource-card">
+        <img src="../assets/images/learn-computing-programming-data-science-es.png"
+             alt="Computación y Programación para Ciencia de Datos">
+        <div class="resource-body">
+          <p>
+            Python, algoritmos, estructuras de datos, NumPy, pandas, SQL, visualización, Jupyter, Git y análisis reproducible.
+          </p>
+          <a href="learn/computing-programming-data-science/">Explorar ruta →</a>
+        </div>
+      </article>
+
+
       <article class="resource-card">
         <img src="../assets/images/learn-machine-learning.png"
              alt="Machine Learning">
@@ -128,17 +147,6 @@
         </div>
       </article>
 
-      <article class="resource-card">
-        <img src="../assets/images/learn-mathematics-data-science.png"
-             alt="Mathematics for Data Science">
-        <div class="resource-body">
-          <p>
-            Vectors, matrices, geometry, eigenvalues, PCA, SVD,
-            calculus y optimization explicados desde los fundamentos.
-          </p>
-          <a href="learn/mathematics-data-science/">Explorar ruta →</a>
-        </div>
-      </article>
 
       <article class="resource-card">
         <img src="../assets/images/learn-deep-learning.png"
@@ -152,19 +160,71 @@
         </div>
       </article>
 
+
       <article class="resource-card">
-        <img src="../assets/images/learn-sql-python-tools.png"
-             alt="SQL Python and Tools">
+        <img src="../assets/images/learn-artificial-intelligence-es.png"
+             alt="Inteligencia Artificial">
         <div class="resource-body">
+          <span class="soon-badge" style="margin-bottom:12px">Próximamente</span>
           <p>
-            Python, NumPy, pandas, SQL, data cleaning, joins, aggregations,
-            visualization, Jupyter, Git y reproducible analysis.
+            Búsqueda, razonamiento, representación del conocimiento, planificación, agentes inteligentes y sistemas de IA modernos.
           </p>
-          <a href="learn/sql-python-tools/">Explorar ruta →</a>
+          <a href="learn/artificial-intelligence/">Explorar ruta →</a>
         </div>
       </article>
 
-    </div>
+
+      <article class="resource-card">
+        <img src="../assets/images/learn-data-engineering-es.png"
+             alt="Ingeniería de Datos">
+        <div class="resource-body">
+          <span class="soon-badge" style="margin-bottom:12px">Próximamente</span>
+          <p>
+            Pipelines de datos, modelado de datos, almacenes de datos, streaming, orquestación y sistemas de datos confiables.
+          </p>
+          <a href="learn/data-engineering/">Explorar ruta →</a>
+        </div>
+      </article>
+
+
+      <article class="resource-card">
+        <img src="../assets/images/learn-mlops-ai-engineering-es.png"
+             alt="MLOps e Ingeniería de IA">
+        <div class="resource-body">
+          <span class="soon-badge" style="margin-bottom:12px">Próximamente</span>
+          <p>
+            Despliegue, monitoreo y escalamiento de sistemas de machine learning, desde un modelo entrenado hasta un servicio confiable.
+          </p>
+          <a href="learn/mlops-ai-engineering/">Explorar ruta →</a>
+        </div>
+      </article>
+
+
+      <article class="resource-card">
+        <img src="../assets/images/learn-econometrics-causal-inference-es.png"
+             alt="Econometría e Inferencia Causal">
+        <div class="resource-body">
+          <span class="soon-badge" style="margin-bottom:12px">Próximamente</span>
+          <p>
+            Regresión, identificación, experimentos, variables instrumentales, datos de panel y efectos causales.
+          </p>
+          <a href="learn/econometrics-causal-inference/">Explorar ruta →</a>
+        </div>
+      </article>
+
+
+      <article class="resource-card">
+        <img src="../assets/images/learn-applied-data-science-decision-making-es.png"
+             alt="Ciencia de Datos Aplicada y Toma de Decisiones">
+        <div class="resource-body">
+          <p>
+            Evaluación de modelos, umbrales, validación, experimentación y cómo convertir los datos en decisiones de negocio.
+          </p>
+          <a href="learn/applied-data-science-decision-making/">Explorar ruta →</a>
+        </div>
+      </article>
+
+      </div>
 
     <div class="resources-note">
       <strong>Filosofía de aprendizaje:</strong>
