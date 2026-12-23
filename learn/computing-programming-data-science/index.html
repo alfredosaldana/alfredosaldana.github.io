@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Computing and Programming for Data Science learning path by Alfredo Saldana: Python, algorithms, data structures, NumPy, pandas, SQL, EDA, visualization, Jupyter, Git, and reproducibility.">
+<title>Computing and Programming for Data Science — Alfredo Saldana</title>
+<link rel="icon" href="../../assets/images/favicon.svg">
+<link rel="stylesheet" href="../../assets/css/style.css">
+<style>
+  .path-wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  .breadcrumb{margin:0 0 18px;font-size:.94rem;color:#6b7b8f}
+  .breadcrumb a{color:#245f9e;text-decoration:none;font-weight:700}
+  .breadcrumb a:hover{text-decoration:underline}
+
+  .path-intro{display:grid;grid-template-columns:1.12fr .88fr;gap:30px;align-items:center;margin:0 0 36px}
+  .path-copy h2{margin:0 0 12px;color:#0b1f3a;font-size:clamp(1.7rem,3vw,2.35rem)}
+  .path-copy p{margin:0 0 14px;color:#5e6f83;line-height:1.75;font-size:1.03rem}
+  .path-image{width:100%;border-radius:22px;box-shadow:0 16px 38px rgba(18,42,74,.12);border:1px solid #dbe6f2}
+
+  .path-note{margin:18px 0 0;padding:16px 18px;border-radius:15px;background:#eef6ff;border:1px solid #d2e4f7;color:#33506d;line-height:1.65}
+  .section-mini{margin:0 0 10px;color:#5a6b7f;font-size:.94rem;line-height:1.65}
+
+  .guide-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:26px}
+  .guide-card{
+    --accent:#2563a8;
+    position:relative;
+    background:#fff;
+    border:1px solid #dfe8f2;
+    border-radius:18px;
+    padding:24px 20px 20px;
+    box-shadow:0 10px 26px rgba(18,42,74,.07);
+    display:flex;
+    flex-direction:column;
+    min-height:255px;
+    overflow:hidden;
+    transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease
+  }
+  .guide-card::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:var(--accent)}
+
+  .guide-card.group-python{--accent:#2563a8}
+  .guide-card.group-pandas{--accent:#16847a}
+  .guide-card.group-sql{--accent:#7253a5}
+  .guide-card.group-eda{--accent:#c77a22}
+  .guide-card.group-tools{--accent:#53657a}
+
+  .guide-card:hover{transform:translateY(-4px);box-shadow:0 16px 32px rgba(18,42,74,.12);border-color:#cbdced}
+
+  .guide-status{display:inline-flex;align-self:flex-start;padding:5px 9px;border-radius:999px;font-size:.76rem;font-weight:800;letter-spacing:.02em;margin-bottom:11px;background:#f1f5f9;color:#607085}
+  .guide-card h3{margin:0 0 10px;color:#0b1f3a;font-size:1.12rem;line-height:1.36}
+  .guide-card p{margin:0 0 16px;color:#617287;line-height:1.62;font-size:.95rem}
+  .guide-card .disabled-link{margin-top:auto;color:#94a3b8;font-weight:700}
+
+  .sequence{margin:38px 0 0;padding:22px;background:#fff;border:1px solid #dfe8f2;border-radius:18px}
+  .sequence h3{margin:0 0 12px;color:#0b1f3a}
+  .sequence p{color:#5f6f82;line-height:1.7;margin:0 0 12px}
+  .sequence p:last-child{margin-bottom:0}
+
+  @media(max-width:900px){
+    .path-intro{grid-template-columns:1fr}
+    .guide-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  }
+  @media(max-width:620px){
+    .guide-grid{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <div style="display:flex;align-items:center;gap:20px;">
+      <a class="brand" href="../../index.html">Alfredo Saldana</a>
+      <div class="lang-switch" style="display:flex;align-items:center;gap:6px;font-weight:700;font-size:.92rem;white-space:nowrap;">
+        <a href="index.html" aria-current="page" style="color:#2563eb;text-decoration:none;font-weight:800;">EN</a>
+        <span aria-hidden="true" style="color:#64748b;">|</span>
+        <a href="../../es/learn/computing-programming-data-science/" style="color:#111827;text-decoration:none;font-weight:700;">ES</a>
+      </div>
+    </div>
+    <button class="menu-btn" aria-label="Open navigation">☰</button>
+    <nav class="nav">
+      <a href="../../index.html">Home</a>
+      <a href="../../tutorials.html" class="active">Learn</a>
+      <a href="../../projects.html">Projects</a>
+      <a href="../../open-box.html">Open Box</a>
+      <a href="../../about.html">About</a>
+      <a href="../../contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="page-hero">
+  <div class="container">
+    <div class="eyebrow">Learn · Computing and Programming for Data Science</div>
+    <h1>Computing and Programming for Data Science</h1>
+    <p class="lead">Python, algorithms, data structures, and computational thinking for analysis: from NumPy, pandas, and SQL to EDA, visualization, Jupyter, and reproducibility tools.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="path-wrap">
+    <div class="breadcrumb">
+      <a href="../../tutorials.html">Learn</a> → Computing and Programming for Data Science
+    </div>
+
+    <div class="path-intro">
+      <div class="path-copy">
+        <h2>Learn the tools a Data Scientist uses every day.</h2>
+        <p>This path combines programming, data manipulation, SQL, exploratory analysis, and practical workflow tools. The goal is not to memorize isolated syntax, but to build a reproducible process for turning raw data into clear, verifiable, and reusable analysis.</p>
+        <p>We begin with Python and NumPy, move into pandas and data cleaning, then build solid SQL foundations, and finally integrate EDA, visualization, Jupyter, Git/GitHub, virtual environments, and dependency management.</p>
+        <div class="path-note"><strong>Recommended order:</strong> follow the sequence if you are building your toolkit from scratch. If you already know Python, you can begin with pandas or SQL and return to the foundations whenever you need reinforcement.</div>
+      </div>
+
+      <img class="path-image" src="../../assets/images/learn-computing-programming-data-science.png" alt="Computing and Programming for Data Science learning path">
+    </div>
+
+    <div class="eyebrow">Guides</div>
+    <h2 style="margin-top:8px;color:#0b1f3a;">Learning sequence</h2>
+    <p class="section-mini">The path moves from <strong>Python and NumPy</strong> to <strong>pandas and data cleaning</strong>, then to <strong>SQL</strong>, and ends with <strong>EDA, visualization, Jupyter, Git/GitHub, and reproducibility</strong>.</p>
+
+    <div class="path-note" style="margin-top:20px;">
+      <strong>Visual guide:</strong> blue = Python and NumPy, green = pandas and data manipulation, purple = SQL, orange = EDA and visualization, blue-gray = Jupyter, Git/GitHub, and reproducibility.
+    </div>
+
+    <div class="guide-grid">
+      <article class="guide-card group-python">
+        <span class="guide-status">Planned · 1</span>
+        <h3>Python for Data Science: Variables, Types, and Basic Structures</h3>
+        <p>Learn Python syntax, variables, data types, and fundamental structures used in data analysis.</p>
+        <div class="disabled-link">Coming soon</div>
+      </article>
+      <article class="guide-card group-python">
+        <span class="guide-status">Planned · 2</span>
+        <h3>Control Flow in Python: if, for and while</h3>
+        <p>Understand how to control program flow using conditions and loops to automate repetitive tasks.</p>
+        <div class="disabled-link">Coming soon</div>
+      </article>
+      <article class="guide-card group-python">
+        <span class="guide-status">Planned · 3</span>
+        <h3>Functions in Python from First Principles</h3>
+        <p>Build reusable functions, understand parameters and return values, and organize code more clearly.</p>
+        <div class="disabled-link">Coming soon</div>
+      </article>
+      <article class="guide-card group-python">
+        <span class="guide-status">Planned · 4</span>
+        <h3>NumPy Arrays from First Principles</h3>
+        <p>Learn NumPy arrays, shapes, dimensions, indexing, slicing, and why arrays are essential for efficient numerical computing.</p>
+        <div class="disabled-link">Coming soon</div>
+      </article>
+      <article class="guide-card group-python">
+        <span class="guide-status">Planned · 5</span>
+        <h3>Vectorized Operations with NumPy</h3>
+        <p>Understand vectorization, broadcasting, and how NumPy performs operations efficiently without explicit element-by-element loops.</p>
+        <div class="disabled-link">Coming soon</div>
+      </article>
+      <article class="guide-card group-pandas">
+        <span class="guide-status">Planned · 6</span>
+        <h3>pandas Series and DataFrames</h3>
+        <p>Learn Series and DataFrames as the central structures for tabular data analysis with pandas.</p>
+        <div class="disabled-link">Coming soon</div>
+      </article>
+      <article class="guide-card group-pandas">
+        <span class="guide-status">Planned · 7</span>
+        <h3>Selecting, Filtering and Sorting Data with pandas</h3>
+        <p>Select columns, filter rows, sort data, and combine conditions to explore datasets effectively.</p>
+        <div class="disabled-link">Coming soon</div>
+      </article>
+      <article class="guide-card group-pandas">
+        <span class="guide-status">Planned · 8</span>
+        <h3>Data Cleaning with pandas</h3>
+        <p>Develop a workflow for detecting, correcting, and documenting common data-quality problems with pandas.</p>
+        <div class="disabled-link">Coming soon</div>
+      </article>
+      <article class="guide-card group-pandas">
+        <span class="guide-status">Planned · 9</span>
+        <h3>Handling Missing Data with pandas</h3>
+        <p>Understand how to identify and handle missing values without hiding the structure of the underlying problem.</p>
+        <div class="disabled-link">Coming soon</div>
+      </article>
+      <article class="guide-card group-pandas">
+        <span class="guide-status">Planned · 10</span>
+        <h3>GroupBy, Aggregation and Summary Statistics</h3>
+        <p>Use GroupBy, aggregations, and summary statistics to transform detailed data into useful information.</p>
+        <div class="disabled-link">Coming soon</div>
+      </article>
+      <article class="guide-card group-pandas">
+        <span class="guide-status">Planned · 11</span>
+        <h3>Merging and Joining DataFrames</h3>
+        <p>Master merge, join, and concatenation to combine DataFrames using shared keys and table relationships.</p>
+        <div class="disabled-link">Coming soon</div>
+      </article>
+      <article class="guide-card group-pandas">
+        <span class="guide-status">Planned · 12</span>
+        <h3>Working with Dates and Time in pandas</h3>
+        <p>Work with datetimes, parsing, component extraction, time differences, and time-based filtering.</p>
+        <div class="disabled-link">Coming soon</div>
+      </article>
+      <article class="guide-card group-sql">
+        <span class="guide-status">Planned · 13</span>
+        <h3>SQL from First Principles: SELECT, FROM and WHERE</h3>
+        <p>Build basic SQL queries using SELECT, FROM, and WHERE to retrieve information from tables.</p>
+        <div class="disabled-link">Coming soon</div>
+      </article>
+      <article class="guide-card group-sql">
+        <span class="guide-status">Planned · 14</span>
+        <h3>SQL Aggregations: GROUP BY and HAVING</h3>
+        <p>Learn GROUP BY, aggregate functions, and HAVING to summarize data directly in SQL.</p>
+        <div class="disabled-link">Coming soon</div>
+      </article>
+      <article class="guide-card group-sql">
+        <span class="guide-status">Planned · 15</span>
+        <h3>SQL JOINs from First Principles</h3>
+        <p>Understand INNER, LEFT, RIGHT, and FULL JOIN and how to connect tables logically.</p>
+        <div class="disabled-link">Coming soon</div>
+      </article>
+      <article class="guide-card group-sql">
+        <span class="guide-status">Planned · 16</span>
+        <h3>Subqueries and Common Table Expressions (CTEs)</h3>
+        <p>Structure complex queries with subqueries and Common Table Expressions to improve clarity and reuse.</p>
+        <div class="disabled-link">Coming soon</div>
+      </article>
+      <article class="guide-card group-sql">
+        <span class="guide-status">Planned · 17</span>
+        <h3>SQL Window Functions</h3>
+        <p>Use Window Functions for rankings, running totals, comparisons, and calculations within partitions.</p>
+        <div class="disabled-link">Coming soon</div>
+      </article>
+      <article class="guide-card group-sql">
+        <span class="guide-status">Planned · 18</span>
+        <h3>CASE WHEN and Conditional Logic in SQL</h3>
+        <p>Use CASE WHEN to add conditional logic and create derived variables directly inside SQL queries.</p>
+        <div class="disabled-link">Coming soon</div>
+      </article>
+      <article class="guide-card group-eda">
+        <span class="guide-status">Planned · 19</span>
+        <h3>Exploratory Data Analysis (EDA) with Python</h3>
+        <p>Develop Exploratory Data Analysis using descriptive statistics, visual inspection, and structured questions about the data.</p>
+        <div class="disabled-link">Coming soon</div>
+      </article>
+      <article class="guide-card group-eda">
+        <span class="guide-status">Planned · 20</span>
+        <h3>Data Visualization with Matplotlib</h3>
+        <p>Build clear visualizations with Matplotlib to communicate patterns, relationships, and distributions.</p>
+        <div class="disabled-link">Coming soon</div>
+      </article>
+      <article class="guide-card group-eda">
+        <span class="guide-status">Planned · 21</span>
+        <h3>Data Visualization with Seaborn</h3>
+        <p>Explore Seaborn as a high-level interface for fast and expressive statistical visualizations.</p>
+        <div class="disabled-link">Coming soon</div>
+      </article>
+      <article class="guide-card group-tools">
+        <span class="guide-status">Planned · 22</span>
+        <h3>Jupyter Notebook Workflow for Data Science</h3>
+        <p>Organize reproducible analysis in Jupyter Notebook through a clear sequence of loading, transformation, analysis, and results.</p>
+        <div class="disabled-link">Coming soon</div>
+      </article>
+      <article class="guide-card group-tools">
+        <span class="guide-status">Planned · 23</span>
+        <h3>Git and GitHub for Data Science Projects</h3>
+        <p>Understand repositories, commits, branches, README files, version control, and collaboration for Data Science projects.</p>
+        <div class="disabled-link">Coming soon</div>
+      </article>
+      <article class="guide-card group-tools">
+        <span class="guide-status">Planned · 24</span>
+        <h3>Virtual Environments, Packages and requirements.txt</h3>
+        <p>Learn to manage dependencies, virtual environments, and requirements.txt so a project can be reproduced on another machine.</p>
+        <div class="disabled-link">Coming soon</div>
+      </article>
+      <article class="guide-card group-tools">
+        <span class="guide-status">Planned · 25</span>
+        <h3>From Raw Data to Reproducible Analysis</h3>
+        <p>Integrate Python, NumPy, pandas, SQL, visualization, Jupyter, and Git/GitHub into a reproducible workflow from beginning to end.</p>
+        <div class="disabled-link">Coming soon</div>
+      </article>
+    </div>
+
+    <div class="sequence">
+      <h3>Why this order?</h3>
+      <p>We first build the foundations of Python and NumPy to understand how information is represented and transformed. Then we use pandas to work with tabular datasets, clean data, aggregate information, combine tables, and handle dates.</p>
+      <p>Next, we introduce SQL from SELECT and WHERE through JOINs, CTEs, and Window Functions because much of real Data Science work begins by extracting and organizing information from relational databases.</p>
+      <p>Finally, EDA and visualization turn data into interpretable evidence, while Jupyter, Git/GitHub, virtual environments, and requirements.txt make the analysis easier to document, reproduce, review, and share.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>Alfredo Saldana</h3>
+        <p>Data Scientist · Economist · Educator</p>
+        <p>I study, explore and share ideas across Data Science, Statistics, Machine Learning, Deep Learning and Artificial Intelligence.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <a href="../../projects.html">Projects</a>
+        <a href="../../tutorials.html">Learn</a>
+        <a href="../../open-box.html">Open Box</a>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <a href="https://github.com/alfredosaldana" target="_blank" rel="noopener">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/asaldanamle/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="https://www.youtube.com/@alfredosaldana-ds" target="_blank" rel="noopener">YouTube ↗</a>
+        <a href="../../contact.html">Contact</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Alfredo Saldana</span>
+      <span>Built as a learning and project portfolio.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../../assets/js/script.js"></script>
+</body>
+</html>

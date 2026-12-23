@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Learning paths in Data Science, Statistics, Machine Learning, Mathematics, Deep Learning, SQL, Python, and practical tools.">
+<meta name="description" content="Learning paths in ten areas: Mathematics, Statistics and Probability, Computing and Programming, Machine Learning, Deep Learning, Artificial Intelligence, Data Engineering, MLOps, Econometrics and Causal Inference, and Applied Data Science.">
 <title>Learn — Alfredo Saldana</title>
 <link rel="icon" href="assets/images/favicon.svg">
 <link rel="stylesheet" href="assets/css/style.css">
@@ -92,6 +92,11 @@
   .ai-disclosure h3{margin:0 0 8px;color:#475569;font-size:.9rem;font-weight:700;}
   .ai-disclosure p{margin:0;}
 </style>
+<style>
+  .card-placeholder{aspect-ratio:16/10;display:flex;align-items:center;justify-content:center;padding:22px;text-align:center;background:linear-gradient(135deg,#eef3fa,#e3ebf6);color:#7a8ba1;font-family:'Source Serif 4',Georgia,serif;font-size:1.25rem;font-weight:700;border-bottom:1px solid #dfe8f2}
+  .soon-badge{display:inline-flex;align-self:flex-start;margin:0 0 10px;padding:4px 10px;border-radius:999px;background:#2563eb;color:#fff;font-size:.72rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase}
+  @media(min-width:901px){.cards-3.areas-grid>:last-child:nth-child(3n+1),.learning-grid>:last-child:nth-child(3n+1),.resource-grid>:last-child:nth-child(3n+1){grid-column:2}}
+</style>
 </head>
 
 <body>
@@ -136,17 +141,18 @@
     <div class="learning-grid">
 
       <article class="learn-card">
-        <img src="assets/images/learn-data-science-foundations.png" alt="Data Science Foundations">
+        <img src="assets/images/learn-mathematics-data-science.png" alt="Mathematics for Data Science">
         <div class="card-body">
-          <span class="tag">Foundations</span>
-          <h3>Data Science Foundations</h3>
+          <span class="tag">Mathematics</span>
+          <h3>Mathematics for Data Science</h3>
           <p>
-            Predictions, metrics, thresholds, class imbalance, validation, calibration,
-            generalization, and reliable model evaluation.
+            Vectors, matrices, linear systems, projections, eigenvalues, PCA, SVD,
+            calculus, gradients, and optimization.
           </p>
-          <a href="learn/data-science-foundations/"><strong>Explore path →</strong></a>
+          <a href="learn/mathematics-data-science/"><strong>Explore path →</strong></a>
         </div>
       </article>
+
 
       <article class="learn-card">
         <img src="assets/images/learn-statistics-probability.png" alt="Statistics and Probability">
@@ -161,6 +167,20 @@
         </div>
       </article>
 
+
+      <article class="learn-card">
+        <img src="assets/images/learn-computing-programming-data-science.png" alt="Computing and Programming for Data Science">
+        <div class="card-body">
+          <span class="tag">Programming</span>
+          <h3>Computing and Programming for Data Science</h3>
+          <p>
+            Python, algorithms, data structures, NumPy, pandas, SQL, EDA, visualization, Jupyter, Git/GitHub, and reproducible workflows.
+          </p>
+          <a href="learn/computing-programming-data-science/"><strong>Explore path →</strong></a>
+        </div>
+      </article>
+
+
       <article class="learn-card">
         <img src="assets/images/learn-machine-learning.png" alt="Machine Learning">
         <div class="card-body">
@@ -174,18 +194,6 @@
         </div>
       </article>
 
-      <article class="learn-card">
-        <img src="assets/images/learn-mathematics-data-science.png" alt="Mathematics for Data Science">
-        <div class="card-body">
-          <span class="tag">Mathematics</span>
-          <h3>Mathematics for Data Science</h3>
-          <p>
-            Vectors, matrices, linear systems, projections, eigenvalues, PCA, SVD,
-            calculus, gradients, and optimization.
-          </p>
-          <a href="learn/mathematics-data-science/"><strong>Explore path →</strong></a>
-        </div>
-      </article>
 
       <article class="learn-card">
         <img src="assets/images/learn-deep-learning.png" alt="Deep Learning">
@@ -200,20 +208,76 @@
         </div>
       </article>
 
+
       <article class="learn-card">
-        <img src="assets/images/learn-sql-python-tools.png" alt="SQL Python and Tools">
+        <img src="assets/images/learn-artificial-intelligence.png" alt="Artificial Intelligence">
         <div class="card-body">
-          <span class="tag">Tools</span>
-          <h3>SQL, Python &amp; Tools</h3>
+          <span class="soon-badge">Coming soon</span>
+          <span class="tag">AI</span>
+          <h3>Artificial Intelligence</h3>
           <p>
-            Python, NumPy, pandas, SQL, EDA, visualization, Jupyter,
-            Git/GitHub, and reproducible Data Science workflows.
+            Search, reasoning, knowledge representation, planning, reasoning under uncertainty, intelligent agents, and modern AI systems.
           </p>
-          <a href="learn/sql-python-tools/"><strong>Explore path →</strong></a>
+          <a href="learn/artificial-intelligence/"><strong>Explore path →</strong></a>
         </div>
       </article>
 
-    </div>
+
+      <article class="learn-card">
+        <img src="assets/images/learn-data-engineering.png" alt="Data Engineering">
+        <div class="card-body">
+          <span class="soon-badge">Coming soon</span>
+          <span class="tag">Data Systems</span>
+          <h3>Data Engineering</h3>
+          <p>
+            Data pipelines, data modeling, warehouses and lakes, batch and streaming processing, orchestration, and data quality.
+          </p>
+          <a href="learn/data-engineering/"><strong>Explore path →</strong></a>
+        </div>
+      </article>
+
+
+      <article class="learn-card">
+        <img src="assets/images/learn-mlops-ai-engineering.png" alt="MLOps and AI Engineering">
+        <div class="card-body">
+          <span class="soon-badge">Coming soon</span>
+          <span class="tag">Production</span>
+          <h3>MLOps and AI Engineering</h3>
+          <p>
+            Experiment tracking, model serving, containers, CI/CD, monitoring, drift, and engineering applications with AI models.
+          </p>
+          <a href="learn/mlops-ai-engineering/"><strong>Explore path →</strong></a>
+        </div>
+      </article>
+
+
+      <article class="learn-card">
+        <img src="assets/images/learn-econometrics-causal-inference.png" alt="Econometrics and Causal Inference">
+        <div class="card-body">
+          <span class="soon-badge">Coming soon</span>
+          <span class="tag">Causality</span>
+          <h3>Econometrics and Causal Inference</h3>
+          <p>
+            Regression, potential outcomes, experiments, instrumental variables, difference-in-differences, panel data, and causal effects.
+          </p>
+          <a href="learn/econometrics-causal-inference/"><strong>Explore path →</strong></a>
+        </div>
+      </article>
+
+
+      <article class="learn-card">
+        <img src="assets/images/learn-applied-data-science-decision-making.png" alt="Applied Data Science and Decision Making">
+        <div class="card-body">
+          <span class="tag">Decisions</span>
+          <h3>Applied Data Science and Decision Making</h3>
+          <p>
+            Predictions, metrics, thresholds, validation, calibration, experimentation, and turning model results into reliable decisions.
+          </p>
+          <a href="learn/applied-data-science-decision-making/"><strong>Explore path →</strong></a>
+        </div>
+      </article>
+
+      </div>
 
   </div>
 </section>

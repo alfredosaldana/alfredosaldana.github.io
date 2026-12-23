@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Data Engineering learning path by Alfredo Saldana: data pipelines, data modeling, warehouses, streaming, orchestration, and reliable data systems.">
+<title>Data Engineering — Alfredo Saldana</title>
+<link rel="icon" href="../../assets/images/favicon.svg">
+<link rel="stylesheet" href="../../assets/css/style.css">
+<style>
+  .path-wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  .breadcrumb{margin:0 0 18px;font-size:.94rem;color:#6b7b8f}
+  .breadcrumb a{color:#245f9e;text-decoration:none;font-weight:700}
+  .breadcrumb a:hover{text-decoration:underline}
+
+  .path-intro{display:grid;grid-template-columns:1.12fr .88fr;gap:30px;align-items:center;margin:0 0 36px}
+  .path-copy h2{margin:0 0 12px;color:#0b1f3a;font-size:clamp(1.7rem,3vw,2.35rem)}
+  .path-copy p{margin:0 0 14px;color:#5e6f83;line-height:1.75;font-size:1.03rem}
+  .path-image{width:100%;border-radius:22px;box-shadow:0 16px 38px rgba(18,42,74,.12);border:1px solid #dbe6f2}
+
+  .path-note{margin:18px 0 0;padding:16px 18px;border-radius:15px;background:#fff5ed;border:1px solid #f3d8bf;color:#704d2f;line-height:1.65}
+  .section-mini{margin:0 0 10px;color:#5a6b7f;font-size:.94rem;line-height:1.65}
+
+  .guide-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:26px}
+  .guide-card{
+    --accent:#c77a22;
+    position:relative;
+    background:#fff;
+    border:1px solid #dfe8f2;
+    border-radius:18px;
+    padding:24px 20px 20px;
+    box-shadow:0 10px 26px rgba(18,42,74,.07);
+    display:flex;
+    flex-direction:column;
+    min-height:255px;
+    overflow:hidden;
+    transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease
+  }
+  .guide-card::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:var(--accent)}
+
+  .guide-card.group-tensors{--accent:#2563a8}
+  .guide-card.group-training{--accent:#7253a5}
+  .guide-card.group-optimization{--accent:#16847a}
+  .guide-card.group-cnn{--accent:#c77a22}
+  .guide-card.group-sequences{--accent:#b94d5c}
+  .guide-card.group-production{--accent:#53657a}
+
+  .guide-card:hover{transform:translateY(-4px);box-shadow:0 16px 32px rgba(18,42,74,.12);border-color:#cbdced}
+
+  .guide-status{display:inline-flex;align-self:flex-start;padding:5px 9px;border-radius:999px;font-size:.76rem;font-weight:800;letter-spacing:.02em;margin-bottom:11px;background:#f1f5f9;color:#607085}
+  .guide-card h3{margin:0 0 10px;color:#0b1f3a;font-size:1.12rem;line-height:1.36}
+  .guide-card p{margin:0 0 16px;color:#617287;line-height:1.62;font-size:.95rem}
+  .guide-card .disabled-link{margin-top:auto;color:#94a3b8;font-weight:700}
+
+  .sequence{margin:38px 0 0;padding:22px;background:#fff;border:1px solid #dfe8f2;border-radius:18px}
+  .sequence h3{margin:0 0 12px;color:#0b1f3a}
+  .sequence p{color:#5f6f82;line-height:1.7;margin:0 0 12px}
+  .sequence p:last-child{margin-bottom:0}
+
+  @media(max-width:900px){
+    .path-intro{grid-template-columns:1fr}
+    .guide-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  }
+  @media(max-width:620px){
+    .guide-grid{grid-template-columns:1fr}
+  }
+  .coming-banner{display:flex;gap:14px;align-items:flex-start;margin:0 0 30px;padding:18px 20px;border-radius:16px;background:#eef4ff;border:1px solid #cfdcf3;color:#24416b;line-height:1.65}
+  .coming-badge{flex:none;display:inline-flex;padding:5px 11px;border-radius:999px;background:#2563eb;color:#fff;font-size:.76rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase}
+  .topic-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:22px}
+  .topic-item{background:#fff;border:1px solid #dfe8f2;border-left:4px solid #2563eb;border-radius:14px;padding:14px 16px;color:#0b1f3a;font-weight:600;line-height:1.45}
+  @media(max-width:620px){.topic-grid{grid-template-columns:1fr}.coming-banner{flex-direction:column}}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <div style="display:flex;align-items:center;gap:20px;">
+      <a class="brand" href="../../index.html">Alfredo Saldana</a>
+      <div class="lang-switch" style="display:flex;align-items:center;gap:6px;font-weight:700;font-size:.92rem;white-space:nowrap;">
+        <a href="index.html" aria-current="page" style="color:#2563eb;text-decoration:none;font-weight:800;">EN</a>
+        <span aria-hidden="true" style="color:#64748b;">|</span>
+        <a href="../../es/learn/data-engineering/" style="color:#111827;text-decoration:none;font-weight:700;">ES</a>
+      </div>
+    </div>
+    <button class="menu-btn" aria-label="Open navigation">☰</button>
+    <nav class="nav">
+      <a href="../../index.html">Home</a>
+      <a href="../../tutorials.html" class="active">Learn</a>
+      <a href="../../projects.html">Projects</a>
+      <a href="../../open-box.html">Open Box</a>
+      <a href="../../about.html">About</a>
+      <a href="../../contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="page-hero">
+  <div class="container">
+    <div class="eyebrow">Learn · Data Engineering</div>
+    <h1>Data Engineering</h1>
+    <p class="lead">Pipelines, warehouses, streaming, and reliable data systems: how data is collected, stored, transformed, and delivered for analysis.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="path-wrap">
+    <div class="breadcrumb">
+      <a href="../../tutorials.html">Learn</a> → Data Engineering
+    </div>
+
+    <div class="path-intro">
+      <div class="path-copy">
+        <h2>Build the data systems that analysis depends on.</h2>
+        <p>Every model and every dashboard depends on data that arrives on time, in the right shape, and with known quality. Data Engineering studies how to design and maintain the systems that make this possible.</p>
+        <p>This area will cover data modeling, batch and streaming pipelines, data warehouses and lakes, orchestration, data quality, and the practices that keep data systems reliable as they grow.</p>
+      </div>
+      <img class="path-image" src="../../assets/images/learn-data-engineering.png" alt="Data Engineering learning path">
+    </div>
+
+    <div class="coming-banner"><span class="coming-badge">Coming soon</span><span>The guides for this area are in development. This page presents the main topics the area will cover; the learning sequence will be published as the guides are completed.</span></div>
+
+    <div class="eyebrow">Main topics</div>
+    <h2 style="margin-top:8px;color:#0b1f3a;">What this area will cover</h2>
+    <div class="topic-grid">
+      <div class="topic-item">Data sources, formats, and ingestion</div>
+      <div class="topic-item">Relational data modeling</div>
+      <div class="topic-item">Data warehouses and data lakes</div>
+      <div class="topic-item">ETL and ELT pipelines</div>
+      <div class="topic-item">Batch and stream processing</div>
+      <div class="topic-item">Workflow orchestration</div>
+      <div class="topic-item">Data quality and testing</div>
+      <div class="topic-item">Scalable and reliable data systems</div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>Alfredo Saldana</h3>
+        <p>Data Scientist · Economist · Educator</p>
+        <p>I study, explore and share ideas across Data Science, Statistics, Machine Learning, Deep Learning and Artificial Intelligence.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <a href="../../projects.html">Projects</a>
+        <a href="../../tutorials.html">Learn</a>
+        <a href="../../open-box.html">Open Box</a>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <a href="https://github.com/alfredosaldana" target="_blank" rel="noopener">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/asaldanamle/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="https://www.youtube.com/@alfredosaldana-ds" target="_blank" rel="noopener">YouTube ↗</a>
+        <a href="../../contact.html">Contact</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Alfredo Saldana</span>
+      <span>Built as a learning and project portfolio.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../../assets/js/script.js"></script>
+</body>
+</html>
