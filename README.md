@@ -28,6 +28,9 @@ This site includes:
 - JavaScript
 - GitHub Pages
 
+## AI Disclosure
+Artificial intelligence tools, including multiple AI models, were used to assist in drafting, developing, and refining the academic content of these study guides, as well as in preparing initial code drafts for the practical laboratories. The author directed the academic and pedagogical development of the project, including the selection and sequencing of topics, the integration of concepts across the major disciplines of Data Science, the design of practical laboratories, and the determination of the depth and scope of instruction. These resources were developed with the goal of providing a structured, accessible, and academically rigorous foundation for individuals seeking to build knowledge and practical skills in Data Science and its related fields.
+
 ## Connect
 
 - GitHub: https://github.com/alfredosaldana
